@@ -1,0 +1,10 @@
+html,body{background:#f1ebe6;margin:0}
+body{display:grid;place-items:center;min-height:100vh;min-height:100dvh;box-sizing:border-box;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.card{width:min(100%,clamp(420px,55.957dvh,600px));position:relative;container-type:inline-size}
+img{display:block;width:100%;height:auto}
+.btn{position:absolute;left:8.115%;width:84.12%;height:max(46px,11.606cqw);border-radius:3cqw;display:flex;align-items:center;justify-content:center;transition:background .15s;touch-action:manipulation}
+#whatsapp{bottom:46.43555%}
+#instagram{top:54.58984%}
+@media(hover:hover){.btn:hover{background:#886e6912}}
+.btn:active{background:#886e6925}
+.btn:focus-visible{outline:3px solid #634844;outline-offset:2px}
